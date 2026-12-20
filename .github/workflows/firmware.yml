@@ -1,0 +1,66 @@
+name: Firmware and host tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check wheel timing, protocol and both scenarios
+        working-directory: ardustim
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror -Iardustim -x c++ \
+            ardustim/ardustim.ino ardustim/bench.cpp ardustim/console.cpp \
+            test/bench_test.cpp -o "$RUNNER_TEMP/bench_test"
+          "$RUNNER_TEMP/bench_test"
+      - name: Test the Python client without a serial device
+        working-directory: ardustim
+        run: |
+          python3 -m venv "$RUNNER_TEMP/client"
+          source "$RUNNER_TEMP/client/bin/activate"
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s test
+      - name: Check desktop JavaScript syntax
+        run: node --check UI/renderer.js
+
+  firmware:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PLATFORMIO_SETTING_ENABLE_TELEMETRY: "No"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install PlatformIO
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pio"
+          "$RUNNER_TEMP/pio/bin/python" -m pip install platformio==6.1.19
+          echo "$RUNNER_TEMP/pio/bin" >> "$GITHUB_PATH"
+      - name: Build both ESP32 targets
+        run: pio run -d ardustim -e esp32dev -e esp32-s3-devkitc-1
+      - name: Compare AVR images with the same upstream catalog and toolchain
+        shell: bash
+        run: |
+          baseline="$RUNNER_TEMP/upstream"
+          mkdir "$baseline"
+          git archive 51f624a9ae369035211952862befe099c2b93a58 ardustim | tar -x -C "$baseline"
+          pio run -d "$baseline/ardustim"
+          pio run -d ardustim
+          for board in diecimilaatmega328 nano uno; do
+            hex="ardustim/.pio/build/$board/firmware.hex"
+            cmp "$baseline/$hex" "$hex"
+          done
