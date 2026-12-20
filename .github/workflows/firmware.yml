@@ -25,6 +25,7 @@ jobs:
             ardustim/ardustim.ino ardustim/bench.cpp ardustim/console.cpp \
             test/bench_test.cpp -o "$RUNNER_TEMP/bench_test"
           "$RUNNER_TEMP/bench_test"
+          python3 test/render_waveforms.py "$RUNNER_TEMP/bench_test" --check
       - name: Test the Python client without a serial device
         working-directory: ardustim
         run: |
@@ -32,8 +33,22 @@ jobs:
           source "$RUNNER_TEMP/client/bin/activate"
           python -m pip install -r requirements.txt
           python -m unittest discover -s test
-      - name: Check desktop JavaScript syntax
-        run: node --check UI/renderer.js
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22.x'
+          cache: npm
+          cache-dependency-path: UI/package-lock.json
+      - name: Test and build the offline console
+        working-directory: UI
+        shell: bash
+        run: |
+          npm ci --ignore-scripts
+          npm test
+          npm run build
+          cd ../ardustim
+          "$RUNNER_TEMP/bench_test" --trace | node ../UI/test/compare-trace.mjs
+      - name: Check legacy desktop JavaScript syntax
+        run: node --check legacy/desktop/renderer.js
 
   firmware:
     runs-on: ubuntu-24.04

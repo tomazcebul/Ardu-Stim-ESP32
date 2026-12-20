@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1120" viewBox="0 0 1360 1120">
+<title>Ardu-Stim ESP32 and ESP32-S3 bench pin assignments</title>
+<desc>Component side with USB at the bottom. Colored contacts are listed in the wiring guide. Numbers next to the contacts are header positions.</desc>
+<rect width="1360" height="1120" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000000">
+<text x="680" y="52" font-size="34" text-anchor="middle" font-weight="700">Ardu-Stim  /  3.3 V bench signals</text>
+<text x="680" y="90" font-size="21" text-anchor="middle" font-weight="400">Component side  |  Antenna at top, USB at bottom  |  Check your board revision</text>
+<path d="M28 112 L1332 112" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<path d="M680 130 L680 1036" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+<text x="340" y="160" font-size="28" text-anchor="middle" font-weight="700">ESP32-DevKitC V4</text>
+<text x="340" y="195" font-size="19" text-anchor="middle" font-weight="400">WROOM-32  /  19 contacts per side</text>
+<rect x="239.0" y="242" width="202" height="608" rx="5" stroke="#495057" stroke-width="3" fill="none"/>
+<rect x="273.0" y="211" width="134" height="31" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="340" y="231" font-size="15" text-anchor="middle" font-weight="400">ANTENNA</text>
+<text x="257" y="269" font-size="18" text-anchor="middle" font-weight="700">J2</text>
+<text x="423" y="269" font-size="18" text-anchor="middle" font-weight="700">J3</text>
+<rect x="296.5" y="344" width="87" height="170" rx="5" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<text x="340" y="418" font-size="18" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="340" y="455" font-size="17" text-anchor="middle" font-weight="400">V4</text>
+<path d="M201 296 L249 296" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="257" cy="296" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="282" y="302" font-size="17" text-anchor="middle" font-weight="700">1</text>
+<rect x="23.0" y="276" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="112" y="302" font-size="18" text-anchor="middle" font-weight="700">3V3</text>
+<circle cx="257" cy="325" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="354" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="383" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M201 412 L249 412" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="257" cy="412" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="282" y="418" font-size="17" text-anchor="middle" font-weight="700">5</text>
+<rect x="23.0" y="392" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="112" y="418" font-size="18" text-anchor="middle" font-weight="700">POT   GPIO34</text>
+<circle cx="257" cy="441" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="470" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="499" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="528" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="557" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="586" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="615" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="644" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="673" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="702" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="731" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="760" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="789" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="257" cy="818" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M431 296 L479 296" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="296" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="398" y="302" font-size="17" text-anchor="middle" font-weight="700">1</text>
+<rect x="479.0" y="276" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="568" y="302" font-size="18" text-anchor="middle" font-weight="700">GND</text>
+<path d="M431 325 L479 349" stroke="#be4900" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="325" r="8" fill="#be4900" stroke="#be4900" stroke-width="2"/>
+<text x="398" y="331" font-size="17" text-anchor="middle" font-weight="700">2</text>
+<rect x="479.0" y="329" width="178" height="40" rx="5" stroke="#be4900" stroke-width="2" fill="none"/>
+<text x="568" y="355" font-size="18" text-anchor="middle" font-weight="700">MARK   GPIO23</text>
+<path d="M431 354 L479 402" stroke="#7048a8" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="354" r="8" fill="#7048a8" stroke="#7048a8" stroke-width="2"/>
+<text x="398" y="360" font-size="17" text-anchor="middle" font-weight="700">3</text>
+<rect x="479.0" y="382" width="178" height="40" rx="5" stroke="#7048a8" stroke-width="2" fill="none"/>
+<text x="568" y="408" font-size="18" text-anchor="middle" font-weight="700">SYNC   GPIO22</text>
+<circle cx="423" cy="383" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="412" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M431 441 L479 455" stroke="#087f5b" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="441" r="8" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="398" y="447" font-size="17" text-anchor="middle" font-weight="700">6</text>
+<rect x="479.0" y="435" width="178" height="40" rx="5" stroke="#087f5b" stroke-width="2" fill="none"/>
+<text x="568" y="461" font-size="18" text-anchor="middle" font-weight="700">CAM 2   GPIO21</text>
+<circle cx="423" cy="470" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M431 499 L479 508" stroke="#087f5b" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="499" r="8" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="398" y="505" font-size="17" text-anchor="middle" font-weight="700">8</text>
+<rect x="479.0" y="488" width="178" height="40" rx="5" stroke="#087f5b" stroke-width="2" fill="none"/>
+<text x="568" y="514" font-size="18" text-anchor="middle" font-weight="700">CAM 1   GPIO19</text>
+<path d="M431 528 L479 561" stroke="#1864ab" stroke-width="2.5" fill="none"/>
+<circle cx="423" cy="528" r="8" fill="#1864ab" stroke="#1864ab" stroke-width="2"/>
+<text x="398" y="534" font-size="17" text-anchor="middle" font-weight="700">9</text>
+<rect x="479.0" y="541" width="178" height="40" rx="5" stroke="#1864ab" stroke-width="2" fill="none"/>
+<text x="568" y="567" font-size="18" text-anchor="middle" font-weight="700">CRANK   GPIO18</text>
+<circle cx="423" cy="557" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="586" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="615" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="644" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="673" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="702" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="731" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="760" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="789" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="423" cy="818" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<rect x="286.0" y="850" width="108" height="38" rx="5" stroke="#64748b" stroke-width="2" fill="none"/>
+<text x="340" y="874" font-size="16" text-anchor="middle" font-weight="700">USB</text>
+<text x="340" y="931" font-size="19" text-anchor="middle" font-weight="400">USB-to-UART</text>
+<text x="1020" y="160" font-size="28" text-anchor="middle" font-weight="700">ESP32-S3-DevKitC-1</text>
+<text x="1020" y="195" font-size="19" text-anchor="middle" font-weight="400">V1.1 reference  /  22 contacts per side</text>
+<rect x="919.0" y="242" width="202" height="695" rx="5" stroke="#495057" stroke-width="3" fill="none"/>
+<rect x="953.0" y="211" width="134" height="31" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="1020" y="231" font-size="15" text-anchor="middle" font-weight="400">ANTENNA</text>
+<text x="937" y="269" font-size="18" text-anchor="middle" font-weight="700">J1</text>
+<text x="1103" y="269" font-size="18" text-anchor="middle" font-weight="700">J3</text>
+<rect x="976.5" y="344" width="87" height="170" rx="5" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<text x="1020" y="418" font-size="18" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="1020" y="455" font-size="17" text-anchor="middle" font-weight="400">S3</text>
+<path d="M881 296 L929 296" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="296" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="962" y="302" font-size="17" text-anchor="middle" font-weight="700">1</text>
+<rect x="703.0" y="276" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="792" y="302" font-size="18" text-anchor="middle" font-weight="700">3V3</text>
+<circle cx="937" cy="325" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="354" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M881 378 L929 383" stroke="#1864ab" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="383" r="8" fill="#1864ab" stroke="#1864ab" stroke-width="2"/>
+<text x="962" y="389" font-size="17" text-anchor="middle" font-weight="700">4</text>
+<rect x="703.0" y="358" width="178" height="40" rx="5" stroke="#1864ab" stroke-width="2" fill="none"/>
+<text x="792" y="384" font-size="18" text-anchor="middle" font-weight="700">CRANK   GPIO4</text>
+<circle cx="937" cy="412" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M881 437 L929 441" stroke="#087f5b" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="441" r="8" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="962" y="447" font-size="17" text-anchor="middle" font-weight="700">6</text>
+<rect x="703.0" y="417" width="178" height="40" rx="5" stroke="#087f5b" stroke-width="2" fill="none"/>
+<text x="792" y="443" font-size="18" text-anchor="middle" font-weight="700">CAM 1   GPIO6</text>
+<path d="M881 490 L929 470" stroke="#087f5b" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="470" r="8" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="962" y="476" font-size="17" text-anchor="middle" font-weight="700">7</text>
+<rect x="703.0" y="470" width="178" height="40" rx="5" stroke="#087f5b" stroke-width="2" fill="none"/>
+<text x="792" y="496" font-size="18" text-anchor="middle" font-weight="700">CAM 2   GPIO7</text>
+<circle cx="937" cy="499" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="528" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="557" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="586" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M881 615 L929 615" stroke="#7048a8" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="615" r="8" fill="#7048a8" stroke="#7048a8" stroke-width="2"/>
+<text x="962" y="621" font-size="17" text-anchor="middle" font-weight="700">12</text>
+<rect x="703.0" y="595" width="178" height="40" rx="5" stroke="#7048a8" stroke-width="2" fill="none"/>
+<text x="792" y="621" font-size="18" text-anchor="middle" font-weight="700">SYNC   GPIO8</text>
+<circle cx="937" cy="644" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="673" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M881 702 L929 702" stroke="#be4900" stroke-width="2.5" fill="none"/>
+<circle cx="937" cy="702" r="8" fill="#be4900" stroke="#be4900" stroke-width="2"/>
+<text x="962" y="708" font-size="17" text-anchor="middle" font-weight="700">15</text>
+<rect x="703.0" y="682" width="178" height="40" rx="5" stroke="#be4900" stroke-width="2" fill="none"/>
+<text x="792" y="708" font-size="18" text-anchor="middle" font-weight="700">MARK   GPIO9</text>
+<circle cx="937" cy="731" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="760" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="789" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="818" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="847" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="876" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="937" cy="905" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M1111 296 L1159 296" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="1103" cy="296" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="1078" y="302" font-size="17" text-anchor="middle" font-weight="700">1</text>
+<rect x="1159.0" y="276" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="1248" y="302" font-size="18" text-anchor="middle" font-weight="700">GND</text>
+<circle cx="1103" cy="325" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="354" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<path d="M1111 383 L1159 383" stroke="#495057" stroke-width="2.5" fill="none"/>
+<circle cx="1103" cy="383" r="8" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="1078" y="389" font-size="17" text-anchor="middle" font-weight="700">4</text>
+<rect x="1159.0" y="363" width="178" height="40" rx="5" stroke="#495057" stroke-width="2" fill="none"/>
+<text x="1248" y="389" font-size="18" text-anchor="middle" font-weight="700">POT   GPIO1</text>
+<circle cx="1103" cy="412" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="441" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="470" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="499" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="528" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="557" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="586" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="615" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="644" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="673" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="702" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="731" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="760" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="789" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="818" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="847" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="876" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<circle cx="1103" cy="905" r="5" fill="#ffffff" stroke="#b1bbc5" stroke-width="2"/>
+<rect x="931.0" y="937" width="82" height="38" rx="5" stroke="#64748b" stroke-width="2" fill="none"/>
+<text x="972" y="961" font-size="16" text-anchor="middle" font-weight="700">UART</text>
+<rect x="1027.0" y="937" width="82" height="38" rx="5" stroke="#64748b" stroke-width="2" fill="none"/>
+<text x="1068" y="961" font-size="16" text-anchor="middle" font-weight="700">USB</text>
+<text x="1020" y="1018" font-size="19" text-anchor="middle" font-weight="400">Use the left port (UART)</text>
+<path d="M28 1050 L1332 1050" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<text x="680" y="1091" font-size="20" text-anchor="middle" font-weight="400">Numbers inside the board are header positions. POT is an optional input. Never drive a GPIO with 5 V.</text>
+</g>
+</svg>

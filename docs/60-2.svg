@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 1130" width="1140" height="1130">
+<title>60-2 simulated trigger signals, not measured GPIO</title>
+<desc>Four windows of sixteen slots. Solid lines show the selected period; dashed grey shows a clean reference. Times are relative to each period start.</desc>
+<rect width="1140" height="1130" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000000">
+<text x="30" y="40" font-size="28" font-weight="bold">60-2 / crank and cam</text>
+<text x="1110" y="39" text-anchor="end" font-size="20">SIMULATED / not a capture</text>
+<text x="30" y="75" font-size="18">Solid: replay. Dashed: clean reference. Each division is one slot. Time in ms from the start of each period.</text>
+<path d="M30 94 H1110" stroke="#adb5bd"/>
+<text x="30" y="122" font-size="21" font-weight="bold">P11 / DROP 1: crank held low</text>
+<text x="1110" y="122" text-anchor="end" font-size="17">Reference: P10</text>
+<path d="M135.00 137 v165" stroke="#c0cad4"/>
+<text x="135.00" y="327" text-anchor="middle" font-size="16">S0 / 0.000</text>
+<path d="M193.73 137 v165" stroke="#ebeff3"/>
+<path d="M252.49 137 v165" stroke="#ebeff3"/>
+<path d="M311.25 137 v165" stroke="#ebeff3"/>
+<path d="M369.98 137 v165" stroke="#c0cad4"/>
+<text x="369.98" y="327" text-anchor="middle" font-size="16">S4 / 0.667</text>
+<path d="M428.75 137 v165" stroke="#ebeff3"/>
+<path d="M487.51 137 v165" stroke="#ebeff3"/>
+<path d="M546.24 137 v165" stroke="#ebeff3"/>
+<path d="M605.00 137 v165" stroke="#c0cad4"/>
+<text x="605.00" y="327" text-anchor="middle" font-size="16">S8 / 1.333</text>
+<path d="M663.76 137 v165" stroke="#ebeff3"/>
+<path d="M722.49 137 v165" stroke="#ebeff3"/>
+<path d="M781.25 137 v165" stroke="#ebeff3"/>
+<path d="M840.02 137 v165" stroke="#c0cad4"/>
+<text x="840.02" y="327" text-anchor="middle" font-size="16">S12 / 2.000</text>
+<path d="M898.75 137 v165" stroke="#ebeff3"/>
+<path d="M957.51 137 v165" stroke="#ebeff3"/>
+<path d="M1016.27 137 v165" stroke="#ebeff3"/>
+<path d="M1075.00 137 v165" stroke="#c0cad4"/>
+<text x="1075.00" y="327" text-anchor="middle" font-size="16">S16 / 2.667</text>
+<text x="30" y="160" font-size="18">Crank</text>
+<path d="M135 162 h940" stroke="#dee2e6"/>
+<path d="M135 162 H135.00 V144 H193.73 V162 H252.49 V144 H311.25 V162 H369.98 V144 H428.75 V162 H487.51 V144 H546.24 V162 H605.00 V144 H663.76 V162 H722.49 V144 H781.25 V162 H840.02 V144 H898.75 V162 H957.51 V144 H1016.27 V162 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 162 H1075.00" fill="none" stroke="#1864ab" stroke-width="3"/>
+<text x="30" y="193" font-size="18">Cam 1</text>
+<path d="M135 195 h940" stroke="#dee2e6"/>
+<path d="M135 195 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 195 H1075.00" fill="none" stroke="#087f5b" stroke-width="3"/>
+<text x="30" y="226" font-size="18">Cam 2</text>
+<path d="M135 228 h940" stroke="#dee2e6"/>
+<path d="M135 228 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 228 H1075.00" fill="none" stroke="#495057" stroke-width="3"/>
+<text x="30" y="259" font-size="18">SYNC</text>
+<path d="M135 261 h940" stroke="#dee2e6"/>
+<path d="M135 261 H135.00 V243 H193.73 V261 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 261 H135.00 V243 H193.73 V261 H1075.00" fill="none" stroke="#7048a8" stroke-width="3"/>
+<text x="30" y="292" font-size="18">MARK</text>
+<path d="M135 294 h940" stroke="#dee2e6"/>
+<path d="M135 294 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 294 H135.00 V276 H1075.00" fill="none" stroke="#be4900" stroke-width="3"/>
+<path d="M30 348 H1110" stroke="#adb5bd"/>
+<text x="30" y="376" font-size="21" font-weight="bold">P16 / MISS 16: one tooth removed</text>
+<text x="1110" y="376" text-anchor="end" font-size="17">Reference: P15</text>
+<path d="M135.00 391 v165" stroke="#c0cad4"/>
+<text x="135.00" y="581" text-anchor="middle" font-size="16">S8 / 1.333</text>
+<path d="M193.76 391 v165" stroke="#ebeff3"/>
+<path d="M252.49 391 v165" stroke="#ebeff3"/>
+<path d="M311.25 391 v165" stroke="#ebeff3"/>
+<path d="M370.01 391 v165" stroke="#c0cad4"/>
+<text x="370.01" y="581" text-anchor="middle" font-size="16">S12 / 2.000</text>
+<path d="M428.73 391 v165" stroke="#ebeff3"/>
+<path d="M487.50 391 v165" stroke="#ebeff3"/>
+<path d="M546.26 391 v165" stroke="#ebeff3"/>
+<path d="M604.98 391 v165" stroke="#c0cad4"/>
+<text x="604.98" y="581" text-anchor="middle" font-size="16">S16 / 2.667</text>
+<path d="M663.74 391 v165" stroke="#ebeff3"/>
+<path d="M722.50 391 v165" stroke="#ebeff3"/>
+<path d="M781.23 391 v165" stroke="#ebeff3"/>
+<path d="M839.99 391 v165" stroke="#c0cad4"/>
+<text x="839.99" y="581" text-anchor="middle" font-size="16">S20 / 3.333</text>
+<path d="M898.75 391 v165" stroke="#ebeff3"/>
+<path d="M957.48 391 v165" stroke="#ebeff3"/>
+<path d="M1016.24 391 v165" stroke="#ebeff3"/>
+<path d="M1075.00 391 v165" stroke="#c0cad4"/>
+<text x="1075.00" y="581" text-anchor="middle" font-size="16">S24 / 4.000</text>
+<text x="30" y="414" font-size="18">Crank</text>
+<path d="M135 416 h940" stroke="#dee2e6"/>
+<path d="M135 416 H135.00 V398 H193.76 V416 H252.49 V398 H311.25 V416 H370.01 V398 H428.73 V416 H487.50 V398 H546.26 V416 H604.98 V398 H663.74 V416 H722.50 V398 H781.23 V416 H839.99 V398 H898.75 V416 H957.48 V398 H1016.24 V416 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 416 H135.00 V398 H193.76 V416 H252.49 V398 H311.25 V416 H370.01 V398 H428.73 V416 H487.50 V398 H546.26 V416 H722.50 V398 H781.23 V416 H839.99 V398 H898.75 V416 H957.48 V398 H1016.24 V416 H1075.00" fill="none" stroke="#1864ab" stroke-width="3"/>
+<text x="30" y="447" font-size="18">Cam 1</text>
+<path d="M135 449 h940" stroke="#dee2e6"/>
+<path d="M135 449 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 449 H1075.00" fill="none" stroke="#087f5b" stroke-width="3"/>
+<text x="30" y="480" font-size="18">Cam 2</text>
+<path d="M135 482 h940" stroke="#dee2e6"/>
+<path d="M135 482 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 482 H1075.00" fill="none" stroke="#495057" stroke-width="3"/>
+<text x="30" y="513" font-size="18">SYNC</text>
+<path d="M135 515 h940" stroke="#dee2e6"/>
+<path d="M135 515 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 515 H1075.00" fill="none" stroke="#7048a8" stroke-width="3"/>
+<text x="30" y="546" font-size="18">MARK</text>
+<path d="M135 548 h940" stroke="#dee2e6"/>
+<path d="M135 548 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 548 H604.98 V530 H663.74 V548 H1075.00" fill="none" stroke="#be4900" stroke-width="3"/>
+<path d="M30 602 H1110" stroke="#adb5bd"/>
+<text x="30" y="630" font-size="21" font-weight="bold">P17 / EXTRA 117: one tooth inside the gap</text>
+<text x="1110" y="630" text-anchor="end" font-size="17">Reference: P15</text>
+<path d="M135.00 645 v165" stroke="#c0cad4"/>
+<text x="135.00" y="835" text-anchor="middle" font-size="16">S110 / 18.333</text>
+<path d="M193.76 645 v165" stroke="#ebeff3"/>
+<path d="M252.49 645 v165" stroke="#ebeff3"/>
+<path d="M311.25 645 v165" stroke="#ebeff3"/>
+<path d="M370.01 645 v165" stroke="#c0cad4"/>
+<text x="370.01" y="835" text-anchor="middle" font-size="16">S114 / 19.000</text>
+<path d="M428.73 645 v165" stroke="#ebeff3"/>
+<path d="M487.50 645 v165" stroke="#ebeff3"/>
+<path d="M546.26 645 v165" stroke="#ebeff3"/>
+<path d="M604.98 645 v165" stroke="#c0cad4"/>
+<text x="604.98" y="835" text-anchor="middle" font-size="16">S118 / 19.667</text>
+<path d="M663.74 645 v165" stroke="#ebeff3"/>
+<path d="M722.50 645 v165" stroke="#ebeff3"/>
+<path d="M781.23 645 v165" stroke="#ebeff3"/>
+<path d="M839.99 645 v165" stroke="#c0cad4"/>
+<text x="839.99" y="835" text-anchor="middle" font-size="16">S122 / 20.333</text>
+<path d="M898.75 645 v165" stroke="#ebeff3"/>
+<path d="M957.48 645 v165" stroke="#ebeff3"/>
+<path d="M1016.24 645 v165" stroke="#ebeff3"/>
+<path d="M1075.00 645 v165" stroke="#c0cad4"/>
+<text x="1075.00" y="835" text-anchor="middle" font-size="16">S126 / 21.000</text>
+<text x="30" y="668" font-size="18">Crank</text>
+<path d="M135 670 h940" stroke="#dee2e6"/>
+<path d="M135 670 H135.00 V652 H193.76 V670 H252.49 V652 H311.25 V670 H370.01 V652 H428.73 V670 H722.50 V652 H781.23 V670 H839.99 V652 H898.75 V670 H957.48 V652 H1016.24 V670 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 670 H135.00 V652 H193.76 V670 H252.49 V652 H311.25 V670 H370.01 V652 H428.73 V670 H546.26 V652 H604.98 V670 H722.50 V652 H781.23 V670 H839.99 V652 H898.75 V670 H957.48 V652 H1016.24 V670 H1075.00" fill="none" stroke="#1864ab" stroke-width="3"/>
+<text x="30" y="701" font-size="18">Cam 1</text>
+<path d="M135 703 h940" stroke="#dee2e6"/>
+<path d="M135 703 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 703 H1075.00" fill="none" stroke="#087f5b" stroke-width="3"/>
+<text x="30" y="734" font-size="18">Cam 2</text>
+<path d="M135 736 h940" stroke="#dee2e6"/>
+<path d="M135 736 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 736 H1075.00" fill="none" stroke="#495057" stroke-width="3"/>
+<text x="30" y="767" font-size="18">SYNC</text>
+<path d="M135 769 h940" stroke="#dee2e6"/>
+<path d="M135 769 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 769 H1075.00" fill="none" stroke="#7048a8" stroke-width="3"/>
+<text x="30" y="800" font-size="18">MARK</text>
+<path d="M135 802 h940" stroke="#dee2e6"/>
+<path d="M135 802 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 802 H546.26 V784 H604.98 V802 H1075.00" fill="none" stroke="#be4900" stroke-width="3"/>
+<path d="M30 856 H1110" stroke="#adb5bd"/>
+<text x="30" y="884" font-size="21" font-weight="bold">P18 / Cam 1 retarded: slot 191 to 193</text>
+<text x="1110" y="884" text-anchor="end" font-size="17">Reference: P22</text>
+<path d="M135.00 899 v165" stroke="#c0cad4"/>
+<text x="135.00" y="1089" text-anchor="middle" font-size="16">S184 / 30.667</text>
+<path d="M193.76 899 v165" stroke="#ebeff3"/>
+<path d="M252.52 899 v165" stroke="#ebeff3"/>
+<path d="M311.25 899 v165" stroke="#ebeff3"/>
+<path d="M370.01 899 v165" stroke="#c0cad4"/>
+<text x="370.01" y="1089" text-anchor="middle" font-size="16">S188 / 31.333</text>
+<path d="M428.77 899 v165" stroke="#ebeff3"/>
+<path d="M487.50 899 v165" stroke="#ebeff3"/>
+<path d="M546.26 899 v165" stroke="#ebeff3"/>
+<path d="M605.02 899 v165" stroke="#c0cad4"/>
+<text x="605.02" y="1089" text-anchor="middle" font-size="16">S192 / 32.000</text>
+<path d="M663.74 899 v165" stroke="#ebeff3"/>
+<path d="M722.50 899 v165" stroke="#ebeff3"/>
+<path d="M781.27 899 v165" stroke="#ebeff3"/>
+<path d="M839.99 899 v165" stroke="#c0cad4"/>
+<text x="839.99" y="1089" text-anchor="middle" font-size="16">S196 / 32.667</text>
+<path d="M898.75 899 v165" stroke="#ebeff3"/>
+<path d="M957.51 899 v165" stroke="#ebeff3"/>
+<path d="M1016.24 899 v165" stroke="#ebeff3"/>
+<path d="M1075.00 899 v165" stroke="#c0cad4"/>
+<text x="1075.00" y="1089" text-anchor="middle" font-size="16">S200 / 33.333</text>
+<text x="30" y="922" font-size="18">Crank</text>
+<path d="M135 924 h940" stroke="#dee2e6"/>
+<path d="M135 924 H135.00 V906 H193.76 V924 H252.52 V906 H311.25 V924 H370.01 V906 H428.77 V924 H487.50 V906 H546.26 V924 H605.02 V906 H663.74 V924 H722.50 V906 H781.27 V924 H839.99 V906 H898.75 V924 H957.51 V906 H1016.24 V924 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 924 H135.00 V906 H193.76 V924 H252.52 V906 H311.25 V924 H370.01 V906 H428.77 V924 H487.50 V906 H546.26 V924 H605.02 V906 H663.74 V924 H722.50 V906 H781.27 V924 H839.99 V906 H898.75 V924 H957.51 V906 H1016.24 V924 H1075.00" fill="none" stroke="#1864ab" stroke-width="3"/>
+<text x="30" y="955" font-size="18">Cam 1</text>
+<path d="M135 957 h940" stroke="#dee2e6"/>
+<path d="M135 957 H546.26 V939 H605.02 V957 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 957 H663.74 V939 H722.50 V957 H1075.00" fill="none" stroke="#087f5b" stroke-width="3"/>
+<text x="30" y="988" font-size="18">Cam 2</text>
+<path d="M135 990 h940" stroke="#dee2e6"/>
+<path d="M135 990 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 990 H1075.00" fill="none" stroke="#495057" stroke-width="3"/>
+<text x="30" y="1021" font-size="18">SYNC</text>
+<path d="M135 1023 h940" stroke="#dee2e6"/>
+<path d="M135 1023 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 1023 H1075.00" fill="none" stroke="#7048a8" stroke-width="3"/>
+<text x="30" y="1054" font-size="18">MARK</text>
+<path d="M135 1056 h940" stroke="#dee2e6"/>
+<path d="M135 1056 H1075.00" fill="none" stroke="#83909e" stroke-dasharray="6 4" stroke-width="3"/>
+<path d="M135 1056 H1075.00" fill="none" stroke="#be4900" stroke-width="3"/>
+</g>
+</svg>

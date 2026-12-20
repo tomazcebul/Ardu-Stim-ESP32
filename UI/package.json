@@ -1,85 +1,36 @@
 {
-  "name": "Ardu-Stim",
-  "version": "1.2.1",
-  "description": "Ardu-Stim engine simulator - Speeduino Version",
-  "main": "main.js",
+  "name": "ardu-stim-console",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline ESP32 trigger simulator console",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron .",
-    "install": "electron-rebuild -f",
-    "package-mac": "electron-builder --mac",
-    "package-mac-workflow": "electron-builder --publish never --mac",
-    "package-win": "electron-builder --win",
-    "package-linux": "electron-builder --linux",
-    "package-linux-workflow": "electron-builder --publish never --linux",
-    "package-arm": "electron-builder --linux --arch=armv7l"
+    "catalog": "node scripts/catalog.mjs",
+    "dev": "npm run catalog && vite",
+    "test": "npm run catalog && node --test test/*.test.mjs",
+    "build": "npm run catalog && tsc --noEmit && parcel build index.html --dist-dir .parcel-out --public-url ./ --no-source-maps --no-content-hash --no-autoinstall && node scripts/inline.mjs"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/speeduino/Ardu-Stim"
-  },
-  "author": {
-    "name": "Josh Stewart",
-    "email": "sales@speeduino.com",
-    "url": "https://speeduino.com"
-  },
-  "license": "GPL v3",
-  "bugs": {
-    "url": "https://github.com/speeduino/Ardu-Stim/Issues"
-  },
-  "homepage": "https://github.com/speeduino/Ardu-Stim",
-  "devDependencies": {
-    "@electron/packager": "^18.3.2",
-    "@electron/rebuild": "^3.6.0",
-    "electron": "^30.0.8",
-    "electron-builder": "^24.13.3"
+  "browserslist": ["Chrome >= 120", "Edge >= 120"],
+  "@parcel/resolver-default": { "packageExports": true },
+  "overrides": {
+    "@mischnic/json-sourcemap": { "@lezer/lr": "1.4.8" }
   },
   "dependencies": {
-    "semver": "^7.3.5",
-    "serialport": "^10.0.2",
-    "usb": "^2.12.1"
+    "@radix-ui/react-switch": "1.4.6",
+    "lucide-react": "1.94.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
   },
-  "build": {
-    "appId": "Test",
-    "buildDependenciesFromSource": false,
-    "npmRebuild": false,
-    "files": [
-      "**/*",
-      "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
-      "!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}",
-      "!**/node_modules/*.d.ts",
-      "!**/node_modules/.bin",
-      "!**/*.{iml,o,hprof,orig,pyc,pyo,rbc,swp,csproj,sln,xproj}",
-      "!.editorconfig",
-      "!**/._*",
-      "!**/{.DS_Store,.git,.hg,.svn,CVS,RCS,SCCS,.gitignore,.gitattributes}",
-      "!**/{__pycache__,thumbs.db,.flowconfig,.idea,.vs,.nyc_output}",
-      "!**/{appveyor.yml,.travis.yml,circle.yml}",
-      "!**/{npm-debug.log,yarn.lock,.yarn-integrity,.yarn-metadata.json}",
-      "bin",
-      "firmwares"
-    ],
-    "extraResources": [
-      "bin",
-      "firmwares"
-    ],
-    "win": {
-      "icon": "assets/icons/win/icon.ico",
-      "target": [
-        "portable"
-      ]
-    },
-    "linux": {
-      "icon": "assets/icons/png/512x512.png",
-      "target": [
-        "AppImage"
-      ]
-    },
-    "mac": {
-      "icon": "assets/icons/mac/icon.icns",
-      "target": [
-        "dmg"
-      ]
-    }
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "parcel": "2.16.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
   }
 }

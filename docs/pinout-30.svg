@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="594" viewBox="0 0 1360 594">
+<title>Ardu-Stim: classic ESP32, 15 contacts on each side</title>
+<desc>Component side with Micro-USB on the left. Crank D18, cams D19 and D21, SYNC D22, MARK D23. Optional pot input D34. Use 3.3 V logic.</desc>
+<rect width="1360" height="594" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000000">
+<text x="680" y="56" text-anchor="middle" font-size="32" font-weight="700">Ardu-Stim  /  Classic ESP32  /  30 pins</text>
+<text x="680" y="99" text-anchor="middle" font-size="23" font-weight="400">Component side  |  USB left, antenna right  |  3.3 V logic only</text>
+<path d="M30 119 L1330 119" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="93.0" y="198.0" width="1200" height="234" rx="6" fill="none" stroke="#495057" stroke-width="3"/>
+<rect x="21.0" y="278.0" width="72" height="74" rx="6" fill="none" stroke="#495057" stroke-width="2"/>
+<text x="57" y="321" text-anchor="middle" font-size="18" font-weight="700">USB</text>
+<rect x="276.0" y="288.0" width="350" height="54" rx="6" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="451" y="322" text-anchor="middle" font-size="22" font-weight="700">ESP32   /   esp32dev</text>
+<rect x="834.0" y="272.0" width="416" height="86" rx="6" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path d="M1112 272 L1112 358" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="973" y="322" text-anchor="middle" font-size="22" font-weight="700">ESP-32</text>
+<text x="1181" y="322" text-anchor="middle" font-size="20" font-weight="400">Antenna</text>
+<circle cx="154" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="154" y="263" text-anchor="middle" font-size="20" font-weight="400">VIN</text>
+<circle cx="231" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="231" y="263" text-anchor="middle" font-size="20" font-weight="400">GND</text>
+<circle cx="308" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="308" y="263" text-anchor="middle" font-size="20" font-weight="400">D13</text>
+<circle cx="385" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="385" y="263" text-anchor="middle" font-size="20" font-weight="400">D12</text>
+<circle cx="462" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="462" y="263" text-anchor="middle" font-size="20" font-weight="400">D14</text>
+<circle cx="539" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="539" y="263" text-anchor="middle" font-size="20" font-weight="400">D27</text>
+<circle cx="616" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="616" y="263" text-anchor="middle" font-size="20" font-weight="400">D26</text>
+<circle cx="693" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="693" y="263" text-anchor="middle" font-size="20" font-weight="400">D25</text>
+<circle cx="770" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="770" y="263" text-anchor="middle" font-size="20" font-weight="400">D33</text>
+<circle cx="847" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="847" y="263" text-anchor="middle" font-size="20" font-weight="400">D32</text>
+<circle cx="924" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="924" y="263" text-anchor="middle" font-size="20" font-weight="400">D35</text>
+<circle cx="1001" cy="224" r="9" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="1001" y="263" text-anchor="middle" font-size="20" font-weight="700">D34</text>
+<circle cx="1078" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1078" y="263" text-anchor="middle" font-size="20" font-weight="400">VN</text>
+<circle cx="1155" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1155" y="263" text-anchor="middle" font-size="20" font-weight="400">VP</text>
+<circle cx="1232" cy="224" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1232" y="263" text-anchor="middle" font-size="20" font-weight="400">EN</text>
+<circle cx="154" cy="406" r="9" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="154" y="381" text-anchor="middle" font-size="20" font-weight="700">3V3</text>
+<circle cx="231" cy="406" r="9" fill="#495057" stroke="#495057" stroke-width="2"/>
+<text x="231" y="381" text-anchor="middle" font-size="20" font-weight="700">GND</text>
+<circle cx="308" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="308" y="381" text-anchor="middle" font-size="20" font-weight="400">D15</text>
+<circle cx="385" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="385" y="381" text-anchor="middle" font-size="20" font-weight="400">D2</text>
+<circle cx="462" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="462" y="381" text-anchor="middle" font-size="20" font-weight="400">D4</text>
+<circle cx="539" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="539" y="381" text-anchor="middle" font-size="20" font-weight="400">RX2</text>
+<circle cx="616" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="616" y="381" text-anchor="middle" font-size="20" font-weight="400">TX2</text>
+<circle cx="693" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="693" y="381" text-anchor="middle" font-size="20" font-weight="400">D5</text>
+<circle cx="770" cy="406" r="9" fill="#1864ab" stroke="#1864ab" stroke-width="2"/>
+<text x="770" y="381" text-anchor="middle" font-size="20" font-weight="700">D18</text>
+<circle cx="847" cy="406" r="9" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="847" y="381" text-anchor="middle" font-size="20" font-weight="700">D19</text>
+<circle cx="924" cy="406" r="9" fill="#087f5b" stroke="#087f5b" stroke-width="2"/>
+<text x="924" y="381" text-anchor="middle" font-size="20" font-weight="700">D21</text>
+<circle cx="1001" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1001" y="381" text-anchor="middle" font-size="20" font-weight="400">RX0</text>
+<circle cx="1078" cy="406" r="9" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1078" y="381" text-anchor="middle" font-size="20" font-weight="400">TX0</text>
+<circle cx="1155" cy="406" r="9" fill="#7048a8" stroke="#7048a8" stroke-width="2"/>
+<text x="1155" y="381" text-anchor="middle" font-size="20" font-weight="700">D22</text>
+<circle cx="1232" cy="406" r="9" fill="#be4900" stroke="#be4900" stroke-width="2"/>
+<text x="1232" y="381" text-anchor="middle" font-size="20" font-weight="700">D23</text>
+<rect x="883.0" y="133.0" width="236" height="48" rx="6" fill="none" stroke="#495057" stroke-width="2"/>
+<text x="1001" y="164" text-anchor="middle" font-size="21" font-weight="700">POT / GPIO34 in</text>
+<path d="M1001 181 L1001 215" fill="none" stroke="#495057" stroke-width="2"/>
+<path d="M154 415 L154 442" fill="none" stroke="#495057" stroke-width="3"/>
+<path d="M154 442 L105 474" fill="none" stroke="#495057" stroke-width="3"/>
+<rect x="26.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#495057" stroke-width="2"/>
+<text x="105" y="507" text-anchor="middle" font-size="20" font-weight="700">3V3 / pot</text>
+<path d="M231 415 L231 442" fill="none" stroke="#495057" stroke-width="3"/>
+<path d="M231 442 L274 474" fill="none" stroke="#495057" stroke-width="3"/>
+<rect x="195.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#495057" stroke-width="2"/>
+<text x="274" y="507" text-anchor="middle" font-size="20" font-weight="700">GND</text>
+<path d="M770 415 L770 442" fill="none" stroke="#1864ab" stroke-width="3"/>
+<path d="M770 442 L534 474" fill="none" stroke="#1864ab" stroke-width="3"/>
+<rect x="455.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#1864ab" stroke-width="2"/>
+<text x="534" y="507" text-anchor="middle" font-size="20" font-weight="700">Crank / CH0</text>
+<path d="M847 415 L847 442" fill="none" stroke="#087f5b" stroke-width="3"/>
+<path d="M847 442 L710 474" fill="none" stroke="#087f5b" stroke-width="3"/>
+<rect x="631.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#087f5b" stroke-width="2"/>
+<text x="710" y="507" text-anchor="middle" font-size="20" font-weight="700">Cam 1 / CH1</text>
+<path d="M924 415 L924 442" fill="none" stroke="#087f5b" stroke-width="3"/>
+<path d="M924 442 L886 474" fill="none" stroke="#087f5b" stroke-width="3"/>
+<rect x="807.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#087f5b" stroke-width="2"/>
+<text x="886" y="507" text-anchor="middle" font-size="20" font-weight="700">Cam 2 / CH2</text>
+<path d="M1155 415 L1155 442" fill="none" stroke="#7048a8" stroke-width="3"/>
+<path d="M1155 442 L1062 474" fill="none" stroke="#7048a8" stroke-width="3"/>
+<rect x="983.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#7048a8" stroke-width="2"/>
+<text x="1062" y="507" text-anchor="middle" font-size="20" font-weight="700">SYNC / CH3</text>
+<path d="M1232 415 L1232 442" fill="none" stroke="#be4900" stroke-width="3"/>
+<path d="M1232 442 L1238 474" fill="none" stroke="#be4900" stroke-width="3"/>
+<rect x="1159.0" y="474.0" width="158" height="52" rx="6" fill="none" stroke="#be4900" stroke-width="2"/>
+<text x="1238" y="507" text-anchor="middle" font-size="20" font-weight="700">MARK / CH4</text>
+<text x="680" y="567" text-anchor="middle" font-size="20" font-weight="400">Leave RX0 and TX0 free for serial. Match the printed GPIO labels before connecting.</text>
+</g>
+</svg>

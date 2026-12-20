@@ -263,7 +263,7 @@ static void invalidPrograms()
 }
 
 static void example(const char *path, unsigned slots, unsigned periods,
-                    unsigned crank, unsigned cam, unsigned markers)
+                    unsigned crank, unsigned cam, unsigned markers, bool trace)
 {
   HostBoard b{};
   std::ifstream script(path);
@@ -280,12 +280,22 @@ static void example(const char *path, unsigned slots, unsigned periods,
   assert(rises(f, 0, slots, 1) == crank);
   assert(rises(f, 0, slots, 2) == cam);
   assert(rises(f, 0, slots, markerBit) == markers);
+  if (trace) {
+    for (const Frame &frame : f)
+      printf("%s,%u,%u,%u\n", path, clockHz, frame.ticks, unsigned(frame.levels));
+    return;
+  }
   printf("%s: %u periods, %u crank rises, %u cam rises, %u marker rises\n",
          path, periods, crank, cam, markers);
 }
 
-int main()
+int main(int argc, char **argv)
 {
+  const bool trace = argc == 2 && std::string(argv[1]) == "--trace";
+  if (argc != 1 && !trace) {
+    fprintf(stderr, "Usage: bench_test [--trace]\n");
+    return 2;
+  }
   wheelTiming();
   liveModes();
   desktopProtocol();
@@ -293,8 +303,10 @@ int main()
   rampsAndPhase();
   upstreamPatterns();
   invalidPrograms();
-  example("examples/36-1.stim", 143 * 144, 143, 143 * 70, 141, 4);
-  example("examples/60-2.stim", 25 * 240, 25, 24 * 116, 25, 3);
+  if (trace) puts("scenario,clock_hz,ticks,levels");
+  example("examples/36-1.stim", 143 * 144, 143, 143 * 70, 141, 4, trace);
+  example("examples/60-2.stim", 25 * 240, 25, 24 * 116, 25, 3, trace);
+  if (trace) return 0;
   printf("PASS: %d wheels at four speeds, live modes, desktop frames, deterministic scripts and errors\n",
          MAX_WHEELS);
 }

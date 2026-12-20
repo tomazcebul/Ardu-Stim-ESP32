@@ -6,5 +6,5 @@ wheels_default.jsw
 lib/*
 node_modules/
 .DS_Store
-UI/dist/
-UI/yarn*
+legacy/desktop/dist/
+legacy/desktop/yarn*
