@@ -21,7 +21,13 @@
  #ifndef __WHEEL_DEFS_H__
  #define __WHEEL_DEFS_H__
  
+ #ifdef __AVR__
  #include <avr/pgmspace.h>
+ #elif defined(ARDUINO_ARCH_ESP32)
+ #include <pgmspace.h>
+ #else
+ #define PROGMEM
+ #endif
  
  /* Wheel patterns! 
   *

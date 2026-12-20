@@ -1,3 +1,4 @@
+#ifdef __AVR__
 #include "storage.h"
 #include "EEPROM.h"
 #include "wheel_defs.h"
@@ -122,3 +123,4 @@ void saveConfig()
   EEPROM.update(EEPROM_COMPRESSION_OFFSET, highByte);
   EEPROM.update(EEPROM_COMPRESSION_OFFSET+1, lowByte);
 }
+#endif

@@ -21,7 +21,10 @@
 #ifndef __GLOBALS_H__
 #define __GLOBALS_H__
 
+#include <stdint.h>
+#ifdef ARDUINO
 #include "Arduino.h"
+#endif
 #include "wheel_defs.h"
 
 #define VERSION 2
@@ -75,6 +78,7 @@ struct _wheels {
   const uint16_t wheel_max_edges;
   const uint16_t wheel_degrees;
 };
+extern wheels Wheels[MAX_WHEELS];
 
 //A sin wave of amplitude 100 with a complete cycle in 180 degrees (1 entry per degree). 
 const uint8_t sin_100_180[] PROGMEM = 

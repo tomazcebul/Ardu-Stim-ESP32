@@ -19,6 +19,7 @@
  *
  */
 
+#ifdef __AVR__
 #include "globals.h"
 #include "ardustim.h"
 #include "enums.h"
@@ -226,3 +227,4 @@ void select_previous_wheel_cb()
   
   display_new_wheel();
 }
+#endif

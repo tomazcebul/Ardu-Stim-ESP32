@@ -20,6 +20,7 @@
  */
 
 #include "globals.h"
+#ifdef __AVR__
 #include "ardustim.h"
 #include "enums.h"
 #include "comms.h"
@@ -52,9 +53,7 @@ uint8_t sweep_direction = ASCENDING;
 
 /* Less sensitive globals */
 uint8_t bitshift = 0;
-
-
-
+#endif
 
 wheels Wheels[MAX_WHEELS] = {
    /* Pointer to friendly name string, pointer to edge array, RPM Scaler, Number of edges in the array, whether the number of edges covers 360 or 720 degrees */
@@ -124,6 +123,7 @@ wheels Wheels[MAX_WHEELS] = {
   { GM_40_Tooth_Trans_OSS_friendly_name, GM40toothOSS, 1.0, 80, 360 },
 };
 
+#ifdef __AVR__
 /* Initialization */
 void setup() {
   loadConfig();
@@ -464,3 +464,4 @@ void get_prescaler_bits(uint32_t *potential_oc_value, uint8_t *prescaler, uint8_
     *bitshift = 0;
   }
 }
+#endif
