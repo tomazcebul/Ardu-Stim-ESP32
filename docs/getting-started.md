@@ -129,6 +129,35 @@ Do not use **Upload Firmware** in the [legacy desktop app](../legacy/desktop).
 It programs an Arduino Nano with AVR firmware. The [PlatformIO command reference](https://docs.platformio.org/en/latest/core/userguide/cmd_run.html)
 explains the difference between building and uploading.
 
+### VS Code + PlatformIO IDE (Windows)
+
+The same build and upload can be run from VS Code:
+
+1. Install Git, VS Code and the **PlatformIO IDE** extension. Clone the
+   repository, then use **File > Open Folder** to open
+   `Ardu-Stim-ESP32\ardustim`, the folder containing `platformio.ini`.
+2. In the PlatformIO sidebar, expand **Project Tasks** and select the
+   environment matching the fitted board: `esp32dev` for a classic ESP32
+   with 4 MB flash, or `esp32-s3-devkitc-1` for the specified ESP32-S3
+   DevKitC-1 N8. The first build downloads the platform and toolchain.
+3. Run **General > Build** for that environment. Confirm the final summary
+   says `SUCCESS`; do not select an AVR environment or rely on the default.
+4. Connect the board by its USB-to-UART port. In Device Manager, identify
+   its COM port; do not assume it is `COM3`. Close the browser console and
+   other serial clients, then select that port in PlatformIO.
+5. Run **General > Upload** for the same environment. Upload replaces the
+   firmware on the selected board. If it stays at `Connecting...`, hold
+   **BOOT** and release it when writing starts. Confirm `Hash of data
+   verified` and `SUCCESS` in the output.
+6. To verify the firmware, open the [browser console](#usb-control), connect
+   to the port and let it check the firmware identity and pattern catalog.
+   This check does not start signal output. Keep GPIOs disconnected for the
+   first check.
+
+If Windows Application Control blocks a PlatformIO helper, stop and use a
+machine or installation approved by the administrator. Do not disable or
+bypass the policy.
+
 ## 4. Run a first scenario
 
 Use only one serial client at a time. For initial testing, keep GPIOs
